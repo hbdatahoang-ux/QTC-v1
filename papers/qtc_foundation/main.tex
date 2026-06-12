@@ -1,0 +1,274 @@
+```latex
+\documentclass[11pt]{article}
+
+% ============================================================
+% Packages
+% ============================================================
+
+\usepackage[a4paper,margin=1in]{geometry}
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{bm}
+
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{booktabs}
+\usepackage{enumitem}
+
+\hypersetup{
+colorlinks=true,
+linkcolor=blue,
+citecolor=blue,
+urlcolor=blue
+}
+
+% ============================================================
+% Title
+% ============================================================
+
+\title{
+Quantum Topological Cosmology (QTC-v1):
+A Minimal Information-Theoretic Framework
+for Emergent Geometry and Cosmology
+}
+
+\author{
+Bui Dinh Hoang\\
+Hoa Binh, Viet Nam\\
+\texttt{hbdatahoang@gmail.com}
+}
+
+\date{\today}
+
+% ============================================================
+% Theorems
+% ============================================================
+
+\newtheorem{axiom}{Axiom}
+\newtheorem{definition}{Definition}
+\newtheorem{theorem}{Theorem}
+
+% ============================================================
+% Document
+% ============================================================
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+
+We present Quantum Topological Cosmology (QTC-v1),
+a minimal information-theoretic framework in which
+geometry and cosmological expansion emerge from
+quantum informational structure.
+
+The central hypothesis of QTC is that quantum
+information is fundamental, while spacetime,
+distance, curvature, and cosmological evolution
+are emergent phenomena generated through
+entropy organization and renormalization-group
+coarse-graining.
+
+A reference implementation is provided together
+with several illustrative examples.
+
+\end{abstract}
+
+\tableofcontents
+
+\newpage
+
+% ============================================================
+\section{Introduction}
+% ============================================================
+
+Modern physics suggests deep connections between
+
+\begin{itemize}
+\item quantum information,
+\item entanglement,
+\item geometry,
+\item gravity.
+\end{itemize}
+
+QTC proposes a minimal framework in which
+spacetime is not fundamental but emerges
+from informational relations.
+
+% ============================================================
+\section{Axioms}
+% ============================================================
+
+\begin{axiom}
+Quantum information is fundamental.
+\end{axiom}
+
+\begin{axiom}
+Entropy quantifies informational structure.
+\end{axiom}
+
+\begin{axiom}
+Renormalization-group flow generates emergence.
+\end{axiom}
+
+\begin{axiom}
+Geometry emerges from information.
+\end{axiom}
+
+\begin{axiom}
+Cosmological evolution corresponds to
+large-scale informational coarse-graining.
+\end{axiom}
+
+% ============================================================
+\section{Definitions}
+% ============================================================
+
+\begin{definition}[Quantum State]
+A physical system is represented by a state
+
+\[
+|\Psi\rangle \in \mathcal H.
+\]
+
+\end{definition}
+
+\begin{definition}[Entropy]
+
+\[
+S(\rho)
+=
+-\mathrm{Tr}
+(
+\rho\log\rho
+)
+\]
+
+\end{definition}
+
+\begin{definition}[Mutual Information]
+
+\[
+I(A,B)
+=
+S(A)+S(B)-S(A,B)
+\]
+
+\end{definition}
+
+\begin{definition}[Emergent Distance]
+
+\[
+d_{AB}
+=
+-\log
+\left(
+\frac{I(A,B)}
+     {I_0}
+\right)
+\]
+
+\end{definition}
+
+% ============================================================
+\section{Emergent Theorems}
+% ============================================================
+
+\begin{theorem}
+Strong informational correlations imply
+small emergent distances.
+\end{theorem}
+
+\begin{theorem}
+Entropy organization generates effective
+geometric structure.
+\end{theorem}
+
+\begin{theorem}
+Repeated RG coarse-graining induces
+geometric dilation.
+\end{theorem}
+
+\begin{theorem}
+Cosmic expansion emerges as macroscopic
+RG evolution.
+\end{theorem}
+
+% ============================================================
+\section{Reference Implementation}
+% ============================================================
+
+The QTC-v1 implementation contains:
+
+\begin{itemize}
+\item QuantumState
+\item EntropyCalculator
+\item RGFlow
+\item EmergentGeometry
+\item ObservableCalculator
+\end{itemize}
+
+The implementation serves as a computational
+realization of the theoretical framework.
+
+% ============================================================
+\section{Examples}
+% ============================================================
+
+Example simulations include
+
+\begin{itemize}
+\item single qubit,
+\item two-qubit entanglement,
+\item spin chains,
+\item emergent geometry reconstruction.
+\end{itemize}
+
+% ============================================================
+\section{Discussion}
+% ============================================================
+
+QTC-v1 is intentionally minimal.
+
+The purpose is not to provide a complete
+theory of gravity but to establish a coherent
+framework connecting
+
+\[
+\text{Information}
+\rightarrow
+\text{Entropy}
+\rightarrow
+\text{Geometry}
+\rightarrow
+\text{Cosmology}.
+\]
+
+Future versions will incorporate
+
+\begin{itemize}
+\item tensor networks,
+\item holographic reconstruction,
+\item RG fixed points,
+\item quantitative cosmological predictions.
+\end{itemize}
+
+% ============================================================
+\section{Conclusion}
+% ============================================================
+
+QTC-v1 proposes an information-first view of
+physical reality.
+
+Within this framework geometry and cosmology
+appear as emergent manifestations of quantum
+informational organization and RG evolution.
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+
+\end{document}
+```

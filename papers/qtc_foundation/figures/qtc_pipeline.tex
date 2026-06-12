@@ -1,0 +1,114 @@
+```latex
+% ============================================================
+% Figure: QTC Pipeline
+% ============================================================
+
+\begin{figure*}[t]
+
+\centering
+
+\begin{tikzpicture}[
+
+node distance=2.2cm,
+
+every node/.style={
+font=\small
+},
+
+block/.style={
+draw,
+rounded corners,
+minimum width=2.8cm,
+minimum height=1.0cm,
+align=center
+},
+
+arrow/.style={
+->,
+thick
+}
+
+]
+
+\node[block] (info)
+{
+Quantum\\
+Information
+};
+
+\node[block, right of=info, xshift=1.2cm] (entropy)
+{
+Entropy
+};
+
+\node[block, right of=entropy, xshift=1.2cm] (mi)
+{
+Mutual\\
+Information
+};
+
+\node[block, right of=mi, xshift=1.2cm] (distance)
+{
+Emergent\\
+Distance
+};
+
+\node[block, right of=distance, xshift=1.2cm] (metric)
+{
+Metric
+};
+
+\node[block, below of=mi, yshift=-1.0cm] (geometry)
+{
+Emergent\\
+Geometry
+};
+
+\node[block, below of=distance, yshift=-1.0cm] (rg)
+{
+RG\\
+Flow
+};
+
+\node[block, below of=metric, yshift=-1.0cm] (cosmology)
+{
+Cosmology
+};
+
+% ------------------------------------------------------------
+% arrows
+% ------------------------------------------------------------
+
+\draw[arrow] (info) -- (entropy);
+
+\draw[arrow] (entropy) -- (mi);
+
+\draw[arrow] (mi) -- (distance);
+
+\draw[arrow] (distance) -- (metric);
+
+\draw[arrow] (mi) -- (geometry);
+
+\draw[arrow] (distance) -- (geometry);
+
+\draw[arrow] (geometry) -- (rg);
+
+\draw[arrow] (rg) -- (cosmology);
+
+\draw[arrow] (metric) -- (cosmology);
+
+\end{tikzpicture}
+
+\caption{
+Conceptual pipeline of Quantum Topological Cosmology (QTC-v1).
+Quantum information constitutes the fundamental substrate.
+Entropy and mutual information generate effective distances,
+which give rise to emergent geometry.
+Renormalization-group coarse-graining then produces large-scale
+cosmological structure.
+}
+
+\label{fig:qtc_pipeline}
+
+\end{figure*}
+```

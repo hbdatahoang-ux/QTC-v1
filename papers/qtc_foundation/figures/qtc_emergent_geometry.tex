@@ -1,0 +1,118 @@
+```latex
+% ============================================================
+% Figure: Emergent Geometry
+% ============================================================
+
+\begin{figure*}[t]
+
+\centering
+
+\begin{tikzpicture}[
+
+node distance=2.5cm,
+
+every node/.style={
+font=\small
+},
+
+block/.style={
+draw,
+rounded corners,
+minimum width=3.2cm,
+minimum height=1.1cm,
+align=center
+},
+
+info/.style={
+draw,
+circle,
+minimum size=0.5cm
+},
+
+arrow/.style={
+->,
+thick
+}
+
+]
+
+% ------------------------------------------------------------
+% Information Network
+% ------------------------------------------------------------
+
+\node[info] (a) at (0,1.2) {};
+\node[info] (b) at (1.5,2.2) {};
+\node[info] (c) at (1.5,0.2) {};
+\node[info] (d) at (3.0,1.2) {};
+
+\draw (a) -- (b);
+\draw (a) -- (c);
+\draw (b) -- (d);
+\draw (c) -- (d);
+\draw (b) -- (c);
+
+\node at (1.5,-0.8)
+{
+Information Network
+};
+
+% ------------------------------------------------------------
+% Distance Matrix
+% ------------------------------------------------------------
+
+\node[block, right=4.5cm of d] (distance)
+{
+Distance Matrix\\
+$D_{ij}$
+};
+
+% ------------------------------------------------------------
+% Metric
+% ------------------------------------------------------------
+
+\node[block, below=of distance] (metric)
+{
+Metric Kernel\\
+$g_{ij}=e^{-D_{ij}}$
+};
+
+% ------------------------------------------------------------
+% Geometry
+% ------------------------------------------------------------
+
+\node[block, below=of metric] (geometry)
+{
+Emergent Geometry\\
+$\mathcal{G}$
+};
+
+% ------------------------------------------------------------
+% Arrows
+% ------------------------------------------------------------
+
+\draw[arrow]
+(3.5,1.2)
+-- (distance.west);
+
+\draw[arrow]
+(distance)
+-- (metric);
+
+\draw[arrow]
+(metric)
+-- (geometry);
+
+\end{tikzpicture}
+
+\caption{
+Emergent geometry reconstruction in QTC-v1.
+An informational network generates pairwise distances encoded in the matrix
+$D_{ij}$. The distance matrix is transformed into an effective metric
+kernel $g_{ij}$, from which an emergent geometric structure $\mathcal{G}$
+is reconstructed.
+}
+
+\label{fig:qtc_emergent_geometry}
+
+\end{figure*}
+```

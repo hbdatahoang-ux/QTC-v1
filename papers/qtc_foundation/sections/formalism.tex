@@ -1,0 +1,284 @@
+\section{Mathematical Formalism}
+
+This section introduces the mathematical objects used throughout the QTC framework. The goal is not to construct a complete theory of quantum gravity, but rather to establish a minimal formal structure capable of expressing the emergence of geometry from informational relations.
+
+\subsection{Quantum Information Space}
+
+We assume that the fundamental description of a physical system is given by a quantum state
+
+[
+|\Psi\rangle \in \mathcal{H},
+]
+
+where $\mathcal{H}$ denotes a Hilbert space of informational degrees of freedom.
+
+The corresponding density matrix is
+
+[
+\rho
+====
+
+|\Psi\rangle\langle\Psi|.
+]
+
+More generally, mixed states are represented by positive semidefinite density operators satisfying
+
+[
+\rho \ge 0,
+\qquad
+\mathrm{Tr}(\rho)=1.
+]
+
+\subsection{Entropy}
+
+Entropy measures the informational structure of a quantum state.
+
+The von Neumann entropy is defined as
+
+[
+S(\rho)
+=======
+
+-\mathrm{Tr}
+\left(
+\rho\log\rho
+\right).
+]
+
+For a pure state,
+
+[
+S(\rho)=0,
+]
+
+whereas mixed states possess positive entropy.
+
+Within QTC, entropy serves as the primary quantity characterizing informational organization.
+
+\subsection{Subsystems and Correlations}
+
+Consider two informational subsystems $A$ and $B$.
+
+The reduced density matrices are
+
+[
+\rho_A
+======
+
+\mathrm{Tr}_B(\rho),
+]
+
+[
+\rho_B
+======
+
+\mathrm{Tr}_A(\rho).
+]
+
+The mutual information is defined by
+
+[
+I(A,B)
+======
+
+S(\rho_A)
++
+S(\rho_B)
+---------
+
+S(\rho_{AB}).
+]
+
+Mutual information quantifies the total amount of correlation shared between two informational regions.
+
+Within QTC, informational correlations are regarded as the precursor of geometric relations.
+
+\subsection{Emergent Distance}
+
+A central hypothesis of QTC is that effective distance arises from informational correlations.
+
+We define the emergent distance between two informational regions as
+
+[
+d(A,B)
+======
+
+-\log
+\left(
+\frac{I(A,B)}
+{I_0}
+\right),
+]
+
+where $I_0$ is a reference information scale.
+
+This definition satisfies the expected qualitative behavior:
+
+[
+I(A,B)\uparrow
+\quad\Rightarrow\quad
+d(A,B)\downarrow,
+]
+
+and
+
+[
+I(A,B)\downarrow
+\quad\Rightarrow\quad
+d(A,B)\uparrow.
+]
+
+Thus highly correlated regions appear geometrically close, while weakly correlated regions appear far apart.
+
+\subsection{Distance Matrix}
+
+For a collection of informational regions
+
+[
+{X_1,X_2,\ldots,X_N},
+]
+
+we define the pairwise distance matrix
+
+[
+D_{ij}
+======
+
+d(X_i,X_j).
+]
+
+The matrix
+
+[
+D
+=
+
+(D_{ij})
+]
+
+encodes the effective relational structure of the informational network.
+
+\subsection{Emergent Metric}
+
+Given the distance matrix, an effective metric kernel may be constructed.
+
+In the reference implementation of QTC-v1 we use
+
+[
+g_{ij}
+======
+
+e^{-D_{ij}}.
+]
+
+This metric is positive and symmetric,
+
+[
+g_{ij}
+======
+
+g_{ji},
+]
+
+with
+
+[
+g_{ii}=1.
+]
+
+The metric therefore serves as an effective representation of geometric connectivity emerging from information.
+
+\subsection{Renormalization Group Flow}
+
+The emergence of large-scale structure is modeled through coarse-graining transformations.
+
+Let
+
+[
+\mathcal{R}
+]
+
+denote a renormalization-group transformation acting on informational states.
+
+Repeated application generates a flow
+
+[
+|\Psi_0\rangle
+\rightarrow
+|\Psi_1\rangle
+\rightarrow
+|\Psi_2\rangle
+\rightarrow
+\cdots.
+]
+
+After $n$ coarse-graining steps,
+
+[
+|\Psi_n\rangle
+==============
+
+\mathcal{R}^n
+|\Psi_0\rangle.
+]
+
+The scale parameter associated with the flow is denoted by
+
+[
+\lambda_n.
+]
+
+Within QTC, large-scale geometric and cosmological structures emerge from this RG evolution.
+
+\subsection{Informational Curvature}
+
+The reference implementation introduces an effective curvature proxy based on fluctuations of the distance matrix.
+
+Given
+
+[
+D_{ij},
+]
+
+we define
+
+[
+R_{\mathrm{eff}}
+================
+
+\mathrm{Var}(D_{ij}),
+]
+
+where $\mathrm{Var}$ denotes the variance over pairwise distances.
+
+This quantity does not represent the Ricci scalar of general relativity. Instead, it serves as a computational measure of geometric inhomogeneity within the emergent informational network.
+
+\subsection{Conceptual Hierarchy}
+
+The mathematical structure of QTC may be summarized as
+
+[
+|\Psi\rangle
+\longrightarrow
+\rho
+\longrightarrow
+S
+\longrightarrow
+I
+\longrightarrow
+D
+\longrightarrow
+g
+\longrightarrow
+\mathcal{G},
+]
+
+where
+
+[
+\mathcal{G}
+]
+
+denotes the emergent geometric structure reconstructed from informational relations.
+
+This hierarchy forms the basis for the emergent theorems presented in the following section.

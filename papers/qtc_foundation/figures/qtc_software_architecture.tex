@@ -1,0 +1,120 @@
+```latex
+% ============================================================
+% Figure: QTC Software Architecture
+% ============================================================
+
+\begin{figure*}[t]
+
+\centering
+
+\begin{tikzpicture}[
+
+node distance=2.0cm,
+
+every node/.style={
+font=\small
+},
+
+module/.style={
+draw,
+rounded corners,
+minimum width=4.5cm,
+minimum height=1.0cm,
+align=center
+},
+
+arrow/.style={
+->,
+thick
+}
+
+]
+
+% ------------------------------------------------------------
+% Core modules
+% ------------------------------------------------------------
+
+\node[module] (state)
+{
+state.py\\
+QuantumState
+};
+
+\node[module, below=of state] (entropy)
+{
+entropy.py\\
+Entropy Evaluation
+};
+
+\node[module, below=of entropy] (obs)
+{
+observables.py\\
+Mutual Information \& Correlations
+};
+
+\node[module, below=of obs] (geometry)
+{
+geometry.py\\
+Distance Matrix \& Geometry
+};
+
+\node[module, below=of geometry] (rg)
+{
+rgflow.py\\
+Renormalization Group Flow
+};
+
+% ------------------------------------------------------------
+% Side node
+% ------------------------------------------------------------
+
+\node[module, right=4.8cm of geometry]
+(implementation)
+{
+QTC-v1\\
+Reference Implementation
+};
+
+% ------------------------------------------------------------
+% Arrows
+% ------------------------------------------------------------
+
+\draw[arrow] (state) -- (entropy);
+
+\draw[arrow] (entropy) -- (obs);
+
+\draw[arrow] (obs) -- (geometry);
+
+\draw[arrow] (geometry) -- (rg);
+
+\draw[arrow] (state.east)
+-- (implementation.west);
+
+\draw[arrow] (entropy.east)
+-- (implementation.west);
+
+\draw[arrow] (obs.east)
+-- (implementation.west);
+
+\draw[arrow] (geometry.east)
+-- (implementation.west);
+
+\draw[arrow] (rg.east)
+-- (implementation.west);
+
+\end{tikzpicture}
+
+\caption{
+Software architecture of the QTC-v1 reference implementation.
+Quantum states are represented in \texttt{state.py}, entropy and
+informational observables are computed through dedicated modules,
+geometric reconstruction is performed in \texttt{geometry.py},
+and large-scale emergence is modeled through
+\texttt{rgflow.py}. Together these components implement the
+information-to-geometry pipeline proposed by QTC.
+}
+
+\label{fig:qtc_software_architecture}
+
+\end{figure*}
+```
