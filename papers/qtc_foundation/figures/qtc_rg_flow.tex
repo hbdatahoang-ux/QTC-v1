@@ -1,0 +1,126 @@
+```latex
+% ============================================================
+% Figure: RG Flow and Emergence
+% ============================================================
+
+\begin{figure*}[t]
+
+\centering
+
+\begin{tikzpicture}[
+
+node distance=2.5cm,
+
+every node/.style={
+font=\small
+},
+
+state/.style={
+draw,
+rounded corners,
+minimum width=3.5cm,
+minimum height=1.0cm,
+align=center
+},
+
+note/.style={
+draw,
+dashed,
+rounded corners,
+minimum width=2.5cm,
+minimum height=0.8cm,
+align=center
+},
+
+arrow/.style={
+->,
+thick
+}
+
+]
+
+% ------------------------------------------------------------
+% States
+% ------------------------------------------------------------
+
+\node[state] (psi0)
+{
+Microscopic State\\
+$\Psi_0$
+};
+
+\node[state, below=of psi0] (psi1)
+{
+Coarse-Grained State\\
+$\Psi_1$
+};
+
+\node[state, below=of psi1] (psi2)
+{
+Coarse-Grained State\\
+$\Psi_2$
+};
+
+\node[state, below=of psi2] (psi3)
+{
+Macroscopic State\\
+$\Psi_3$
+};
+
+% ------------------------------------------------------------
+% Scale labels
+% ------------------------------------------------------------
+
+\node[note, right=2.5cm of psi0]
+{
+$\lambda = 1$
+};
+
+\node[note, right=2.5cm of psi1]
+{
+$\lambda = 2$
+};
+
+\node[note, right=2.5cm of psi2]
+{
+$\lambda = 4$
+};
+
+\node[note, right=2.5cm of psi3]
+{
+$\lambda = 8$
+};
+
+% ------------------------------------------------------------
+% RG arrows
+% ------------------------------------------------------------
+
+\draw[arrow]
+(psi0) -- node[right]
+{$\mathcal{R}$}
+(psi1);
+
+\draw[arrow]
+(psi1) -- node[right]
+{$\mathcal{R}$}
+(psi2);
+
+\draw[arrow]
+(psi2) -- node[right]
+{$\mathcal{R}$}
+(psi3);
+
+\end{tikzpicture}
+
+\caption{
+Emergence through repeated renormalization-group (RG) coarse-graining.
+The microscopic informational state $\Psi_0$ evolves under successive RG
+transformations $\mathcal{R}$, generating effective descriptions at larger
+scales. In QTC, large-scale geometry and cosmological structure emerge from
+this hierarchy of coarse-grained informational states.
+}
+
+\label{fig:qtc_rg_flow}
+
+\end{figure*}
+```

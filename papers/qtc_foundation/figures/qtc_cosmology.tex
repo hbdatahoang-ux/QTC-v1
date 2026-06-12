@@ -1,0 +1,106 @@
+```latex
+% ============================================================
+% Figure: Emergent Cosmology
+% ============================================================
+
+\begin{figure*}[t]
+
+\centering
+
+\begin{tikzpicture}[
+
+node distance=2.3cm,
+
+every node/.style={
+font=\small
+},
+
+block/.style={
+draw,
+rounded corners,
+minimum width=3.3cm,
+minimum height=1.1cm,
+align=center
+},
+
+arrow/.style={
+->,
+thick
+}
+
+]
+
+% ------------------------------------------------------------
+% Nodes
+% ------------------------------------------------------------
+
+\node[block] (info)
+{
+Quantum\\
+Information
+};
+
+\node[block, below=of info] (rg)
+{
+Renormalization\\
+Group Flow
+};
+
+\node[block, below=of rg] (scale)
+{
+Increasing\\
+Scale $\lambda$
+};
+
+\node[block, below=of scale] (expansion)
+{
+Emergent\\
+Expansion
+};
+
+\node[block, below=of expansion] (cosmo)
+{
+Effective\\
+Cosmology
+};
+
+% ------------------------------------------------------------
+% Side notes
+% ------------------------------------------------------------
+
+\node[right=3.5cm of scale]
+{
+$\lambda_0 < \lambda_1 < \lambda_2 < \cdots$
+};
+
+\node[right=3.5cm of expansion]
+{
+$a_{\rm eff}\propto \lambda$
+};
+
+% ------------------------------------------------------------
+% Arrows
+% ------------------------------------------------------------
+
+\draw[arrow] (info) -- (rg);
+
+\draw[arrow] (rg) -- (scale);
+
+\draw[arrow] (scale) -- (expansion);
+
+\draw[arrow] (expansion) -- (cosmo);
+
+\end{tikzpicture}
+
+\caption{
+Conceptual cosmological picture of QTC-v1.
+Repeated renormalization-group coarse-graining increases the effective
+scale $\lambda$ of the informational description.
+The resulting growth of scale is interpreted as emergent cosmological
+expansion, leading to an effective large-scale cosmological structure.
+}
+
+\label{fig:qtc_cosmology}
+
+\end{figure*}
+```

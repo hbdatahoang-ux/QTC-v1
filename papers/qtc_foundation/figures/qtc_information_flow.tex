@@ -1,0 +1,105 @@
+```latex
+% ============================================================
+% Figure: Information Flow to Geometry
+% ============================================================
+
+\begin{figure*}[t]
+
+\centering
+
+\begin{tikzpicture}[
+
+node distance=2.4cm,
+
+every node/.style={
+font=\small
+},
+
+block/.style={
+draw,
+rounded corners,
+minimum width=3.0cm,
+minimum height=1.0cm,
+align=center
+},
+
+circleblock/.style={
+draw,
+circle,
+minimum size=1.0cm,
+align=center
+},
+
+arrow/.style={
+->,
+thick
+}
+
+]
+
+% ------------------------------------------------------------
+% Information subsystems
+% ------------------------------------------------------------
+
+\node[circleblock] (A)
+{
+$A$
+};
+
+\node[circleblock, right=5cm of A] (B)
+{
+$B$
+};
+
+\node[block, below=1.8cm of $(A)!0.5!(B)$] (MI)
+{
+Mutual Information\\
+$I(A,B)$
+};
+
+\node[block, below=of MI] (Distance)
+{
+Emergent Distance\\
+$d(A,B)$
+};
+
+\node[block, below=of Distance] (Metric)
+{
+Metric Kernel\\
+$g_{ij}=e^{-d_{ij}}$
+};
+
+\node[block, below=of Metric] (Geometry)
+{
+Emergent Geometry\\
+$\mathcal{G}$
+};
+
+% ------------------------------------------------------------
+% Arrows
+% ------------------------------------------------------------
+
+\draw[arrow] (A) -- (MI);
+
+\draw[arrow] (B) -- (MI);
+
+\draw[arrow] (MI) -- (Distance);
+
+\draw[arrow] (Distance) -- (Metric);
+
+\draw[arrow] (Metric) -- (Geometry);
+
+\end{tikzpicture}
+
+\caption{
+Emergence of geometry from informational correlations.
+Two informational subsystems $A$ and $B$ generate mutual information
+$I(A,B)$, which defines an effective distance $d(A,B)$.
+The collection of pairwise distances produces an emergent metric
+and ultimately an effective geometric structure.
+}
+
+\label{fig:qtc_information_flow}
+
+\end{figure*}
+```

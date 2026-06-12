@@ -1,0 +1,21 @@
+# Core numerical library
+numpy>=2.0.0
+
+# Scientific computing
+scipy>=1.14.0
+
+# Data handling
+pandas>=2.2.0
+
+# Visualization
+matplotlib>=3.9.0
+
+# Graph-based geometry
+networkx>=3.3
+
+# Testing
+pytest>=8.0.0
+
+# Interactive research
+jupyter>=1.1.0
+ipykernel>=6.29.0

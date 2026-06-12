@@ -1,0 +1,89 @@
+```latex
+% ============================================================
+% Figure: QTC Hierarchy
+% ============================================================
+
+\begin{figure*}[t]
+
+\centering
+
+\begin{tikzpicture}[
+
+node distance=1.9cm,
+
+every node/.style={
+font=\small
+},
+
+level/.style={
+draw,
+rounded corners,
+minimum width=5.5cm,
+minimum height=1.0cm,
+align=center
+},
+
+arrow/.style={
+->,
+thick
+}
+
+]
+
+% ------------------------------------------------------------
+% Hierarchy Levels
+% ------------------------------------------------------------
+
+\node[level] (L0)
+{
+Level 0: Fundamental Quantum Information
+};
+
+\node[level, below=of L0] (L1)
+{
+Level 1: Entropy Organization
+};
+
+\node[level, below=of L1] (L2)
+{
+Level 2: Correlation Structure
+};
+
+\node[level, below=of L2] (L3)
+{
+Level 3: Emergent Distance
+};
+
+\node[level, below=of L3] (L4)
+{
+Level 4: Emergent Geometry
+};
+
+\node[level, below=of L4] (L5)
+{
+Level 5: Cosmological Structure
+};
+
+% ------------------------------------------------------------
+% Arrows
+% ------------------------------------------------------------
+
+\draw[arrow] (L0) -- (L1);
+\draw[arrow] (L1) -- (L2);
+\draw[arrow] (L2) -- (L3);
+\draw[arrow] (L3) -- (L4);
+\draw[arrow] (L4) -- (L5);
+
+\end{tikzpicture}
+
+\caption{
+Hierarchical organization of the QTC framework.
+Each effective level emerges from the informational structure of the
+preceding level. Geometry and cosmology are therefore interpreted as
+high-level emergent phenomena rather than fundamental entities.
+}
+
+\label{fig:qtc_hierarchy}
+
+\end{figure*}
+```
